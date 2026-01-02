@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Emanuel 👋
 
-<!--
-**ealves612/ealves612** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Data Analyst | Business Analytics
 
-Here are some ideas to get you started:
+I'm a Data Analyst with a business-oriented mindset, focused on transforming raw data into clear and actionable insights.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔎 What I work with
+- Data analysis using Excel, SQL and BI tools
+- Sales, financial and operational data
+- KPIs, dashboards and performance analysis
+- Business-focused insights and reporting
+
+### 📂 Selected Projects
+- 📊 **Excel Sales Analysis** — Superstore Dataset  
+  Link: https://github.com/ealves612/An-lise-em-Excel---Superstore-Dataset
+
+### 📫 Contact
+- LinkedIn: https://www.linkedin.com/in/emanuel-alves-321902a6/
+- GitHub: https://github.com/ealves612
